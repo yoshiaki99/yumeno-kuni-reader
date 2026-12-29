@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,noimageindex,nofollow,noarchive">
+<title>母娘、夢の国へGO！</title>
+<link rel="stylesheet" href="style.css">
+<a class="skip" href="#reader">本文へ</a>
+<header>
+<svg class="logo" viewBox="0 0 46 42" aria-hidden="true">
+<path fill="#535e9d" d="M2 12Q13 11 22 18Q31 11 42 12V36Q30 35 22 40Q12 35 2 36Z"/>
+<path stroke="#fff" stroke-width="1.6" fill="none" d="M6 12V31Q14 31 22 36Q30 31 38 31V12M22 18V36"/>
+<path fill="#ecac48" d="M24 0Q25 8 32 9Q25 10 24 17Q23 10 16 9Q23 8 24 0M37 0L39 4L43 5L39 6L37 10L36 6L32 5L36 4Z"/>
+</svg>
+<h1><img src="title.png" alt="母娘、夢の国へGO！"></h1>
+<span id="chapter"></span>
+<button id="list" aria-label="ページ一覧" aria-haspopup="dialog"><svg><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>ページ一覧</span></button>
+<button id="full" aria-label="全画面" title="全画面"><svg><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</header>
+<main id="reader" tabindex="-1">
+<div id="viewport"><div id="paper"></div></div>
+<button id="next" aria-label="次のページ"><svg><path d="M15 5l-7 7 7 7"/></svg></button>
+<button id="prev" aria-label="前のページ"><svg><path d="M9 5l7 7-7 7"/></svg></button>
+</main>
+<footer>
+<div class="modes">
+<button id="one" aria-label="単ページ"><svg><rect x="5" y="2" width="14" height="20" rx="1.5"/></svg><span>単ページ</span></button>
+<button id="two" aria-label="見開き"><svg><rect x="1" y="4" width="22" height="16" rx="1.5"/><path d="M12 4v16"/></svg><span>見開き</span></button>
+</div>
+<div class="progress">
+<input type="range" dir="rtl" id="seek" aria-label="ページ移動">
+<output aria-live="polite"><b id="number"></b> / <span id="total"></span></output>
+</div>
+<div class="zoom">
+<button id="minus" aria-label="縮小"><svg><path d="M5 12h14"/></svg></button>
+<button id="scale" aria-label="拡大率を戻す">100%</button>
+<button id="plus" aria-label="拡大"><svg><path d="M5 12h14M12 5v14"/></svg></button>
+</div>
+</footer>
+<dialog aria-label="ページ一覧">
+<div class="bar">ページ一覧 <span id="count"></span><button id="closeList" aria-label="閉じる"><svg><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<select id="jump" aria-label="章を選ぶ"></select>
+<div id="grid"></div>
+</dialog>
+<script src="book.js"></script>
+<script src="reader.js"></script>
+</html>
